@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1d28a62e-b2b2-45b9-ab36-c43463f501cd",
+    "title": "Inception",
+    "genre": "sci-fi",
+    "year": 2010,
+    "rating": 8.8,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "81baf342-87a7-4915-941e-17f3c243cba5",
+    "title": "Interstellar",
+    "genre": "sci-fi",
+    "year": 2014,
+    "rating": 8.7,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "f2478030-84b1-4590-8c82-95c09b69e445",
+    "title": "The Godfather",
+    "genre": "crime",
+    "year": 1972,
+    "rating": 9.2,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "0d952eba-64bd-4bdd-bf47-c627ab3b1174",
+    "title": "Spirited Away",
+    "genre": "animation",
+    "year": 2001,
+    "rating": 8.6,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "c66fc507-0d3d-431a-955f-3c4ee9622007",
+    "title": "Parasite",
+    "genre": "thriller",
+    "year": 2019,
+    "rating": 8.5,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  }
+]
